@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 450px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#search {
+    width: 100%;
+    padding: 8px;
+    margin: 15px 0;
+}
+
+.contact {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    margin: 4px 0;
+}
+
+.contact button {
+    width: auto;
+    margin-right: 5px;
+    background-color: #28a745;
+}
+
+.contact button:last-child {
+    background-color: #dc3545;
+}
